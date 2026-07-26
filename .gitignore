@@ -1,25 +1,48 @@
 # .gitignore
 
-# ignore node_modules and yarn.lock
-node_modules/
-yarn.lock
+# ignore ruff config
+.ruffconfig
+
+# ignore ruff cache
+.ruffcache
+
+# ignore ruff logs
+.rufflog
+
+# ignore vscode files
+.vscode/
 
 # ignore IDE files
 .idea/
-.vscode/
 
-# ignore build artifacts
-dist/
+# ignore other IDE files
+*.iml
 
-# ignore pyc files
-*.pyc
+# ignore node_modules
+node_modules/
+
+# ignore pycache
+__pycache__/
+
+# ignore egg files
+*.egg
 
 # ignore venv
 venv/
 
-# ignore coverage reports
-coverage.xml
-coverage.html
+# ignore build files
+build/
 
-# ignore ruff cache
-.ruff_cache/
+# ignore dist files
+dist/
+
+# ignore coverage files
+coverage.xml
+coverage.py
+
+# ignore other stuff
+*.log
+*.tmp
+*.tmp.txt
+*.tmp.json
+*.tmp.csv
