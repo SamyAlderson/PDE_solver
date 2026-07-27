@@ -1,48 +1,16 @@
 # .gitignore
 
-# ignore ruff config
-.ruffconfig
-
-# ignore ruff cache
-.ruffcache
-
-# ignore ruff logs
-.rufflog
-
-# ignore vscode files
-.vscode/
-
-# ignore IDE files
-.idea/
-
-# ignore other IDE files
-*.iml
-
-# ignore node_modules
+# ignore node_modules folder
 node_modules/
 
-# ignore pycache
+# ignore pycache folders
 __pycache__/
 
-# ignore egg files
-*.egg
-
-# ignore venv
-venv/
-
-# ignore build files
+# ignore build folders
 build/
 
-# ignore dist files
-dist/
+# ignore venv folder
+venv/
 
-# ignore coverage files
-coverage.xml
-coverage.py
-
-# ignore other stuff
-*.log
-*.tmp
-*.tmp.txt
-*.tmp.json
-*.tmp.csv
+# ignore ruff cache
+.ruff_cache/
