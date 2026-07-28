@@ -1,16 +1,29 @@
 # .gitignore
-
-# ignore node_modules folder
-node_modules/
-
-# ignore pycache folders
-__pycache__/
-
-# ignore build folders
-build/
-
-# ignore venv folder
-venv/
-
 # ignore ruff cache
-.ruff_cache/
+.cache
+# ignore ruff config
+.ruffconfig
+.ruffignore
+# ignore ruff logs
+.rufflog
+# ignore ruff temp files
+.rufftmp
+# ignore venv
+venv/
+# ignore node_modules
+node_modules/
+# ignore pycache
+__pycache__/
+# ignore pip cache
+.cache/pip
+# ignore other python stuff
+*.pyc
+*.pyo
+*.egg-info
+# ignore other stuff
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.log
+*.tmp
+*.swp
